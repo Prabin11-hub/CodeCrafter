@@ -14,3 +14,4 @@
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
 
 .logo-mark,.phone-logo-mark{display:flex;align-items:center;justify-content:center;background:var(--emerald);color:#fff;border-radius:9px}.logo-mark{width:30px;height:30px}.logo-mark svg{stroke-width:2.4}.phone-logo-mark{width:22px;height:22px;border-radius:6px}.logo .light span{color:#8de0c5}
+.phone-input{display:flex;align-items:center;border:1px solid var(--line);border-radius:8px;background:#fbfcfa;overflow:hidden}.phone-input:focus-within{border-color:var(--emerald);box-shadow:0 0 0 3px #0f9d7812}.phone-input span{padding-left:12px;color:var(--muted);font-weight:800}.phone-input input{border:0;border-radius:0;flex:1}.phone-input input:focus{border:0;box-shadow:none}
