@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Compiled TypeScript
+dist/
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+
+# Testing
+coverage/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+/src/generated/prisma
